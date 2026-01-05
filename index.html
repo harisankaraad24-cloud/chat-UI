@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+        body {
+            background-color: #f2f2f2;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+        }
+        .chat-box {
+            width: 360px;
+            height: 520px;
+            background-color: #ffffff;
+            border: 1px solid #ccc;
+            display: flex;
+            flex-direction: column;
+        }
+        .chat-header {
+            background-color: #e6e6e6;
+            padding: 12px;
+            text-align: center;
+            font-weight: bold;
+            border-bottom: 1px solid #ccc;
+        }
+        .chat-messages {
+            flex: 1;
+            padding: 12px;
+            overflow-y: auto;
+        }
+        .message {
+            max-width: 75%;
+            padding: 8px 10px;
+            margin-bottom: 10px;
+            font-size: 14px;
+            border-radius: 4px;
+            line-height: 1.4;
+        }
+        .user {
+            background-color: #d1e7dd;
+            align-self: flex-end;
+            margin-left: auto;
+        }
+        .bot {
+            background-color: #eeeeee;
+            align-self: flex-start;
+            margin-right: auto;
+        }
+        .chat-input {
+            display: flex;
+            border-top: 1px solid #ccc;
+        }
+        .chat-input input {
+            flex: 1;
+            padding: 10px;
+            border: none;
+            outline: none;
+            font-size: 14px;
+        }
+        .chat-input button {
+            padding: 10px 15px;
+            border: none;
+            background-color: #4caf50;
+            color: white;
+            cursor: pointer;
+            font-size: 14px;
+        }
+        .chat-input button:hover {
+            background-color: #43a047;
+        }
+        @media (max-width: 400px) {
+            .chat-box {
+                width: 95%;
+                height: 95vh;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="chat-box">
+    <div class="chat-header">
+        easy chat
+    </div>
+    <div class="chat-messages">
+        <div class="message bot">Hello! How can I help you?</div>
+        <div class="message user">Hi, I need some information.</div>
+        <div class="message bot">Sure, please tell me.</div>
+    </div>
+    <div class="chat-input">
+        <input type="text" placeholder="Type a message...">
+        <button>Send</button>
+    </div>
+
+</div>
+    
+</body>
+</html>
